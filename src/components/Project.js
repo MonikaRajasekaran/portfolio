@@ -24,6 +24,12 @@ const Project = () => {
     setShowMoreInvoice(!showMoreInvoice);
   };
 
+  const [showMoreClinicOS, setShowMoreClinicOS] = useState(false);
+
+  const toggleShowMoreClinicOS = () => {
+    setShowMoreClinicOS(!showMoreClinicOS);
+  };
+
 
 
   const handleClick = () => {
@@ -38,6 +44,10 @@ const Project = () => {
     navigate('/invoiceoverview');
   };
 
+  const handleClinicOSClick = () => {
+    navigate('/clinicosoverview');
+  };
+
   const handleClick3 = () => {
     navigate('/airbnboverview');
   };
@@ -50,6 +60,167 @@ const Project = () => {
         <div id="skills" className="portfolio-highlighter flex gap-6 items-center my-8 justify-center md:justify-start w-full max-w-[1050px]">
           <h2 className="min-w-fit text-2xl md:text-4xl font-manrope font-extrabold flex gap-2 items-center">Projects</h2>
           <div className="portfolio-highlighter w-full md:w-full h-[2px] hidden md:block"></div>
+        </div>
+        <div className="bg-portfolio-fold-bg shadow-md w-full h-fit rounded-[20px] p-4 md:p-8 flex gap-4 flex-col justify-between mb-10">
+          <div className="flex gap-4 flex-col md:flex-row flex-col-reverse justify-between">
+            <div className="md:min-h-[350px] md:w-1/2 text-center md:text-left">
+              <h3 className="text-portfolio-highlighter text-2xl md:text-4xl font-manrope font-extrabold">
+                ClinicOS — Multi-Clinic Healthcare Platform
+              </h3>
+
+              <div className="text-portfolio-text-medium text-xs text-left md:text-sm font-rubik font-normal">
+                <div className="html-parser">
+                  <div>
+                    <div>
+                      <span className="leading-relaxed">
+                        <p>
+                          A multi-clinic healthcare operations and management SaaS platform where one
+                          platform owner manages multiple independent clinics, each operating as an
+                          isolated tenant with its own patients, doctors, branches, pharmacy,
+                          laboratory, billing, and audit logs.
+                        </p>
+
+                        <p>Key highlights include:</p>
+
+                        <ul>
+                          <li>
+                            Database-level tenant isolation enforced via PostgreSQL Row Level
+                            Security (<code>tenant_id</code> policies) and Supabase Auth.
+                          </li>
+                          <li>
+                            End-to-end clinical workflow: patient registration, appointments,
+                            consultations, prescriptions, pharmacy POS, and laboratory reports.
+                          </li>
+                          <li>
+                            Role separation across Super Admins, clinic owners/staff, and a
+                            dedicated patient portal for appointments, prescriptions, and lab
+                            reports.
+                          </li>
+                          <li>
+                            Billing, finance, compliance audit trails, CSV/PDF exports (invoices,
+                            prescriptions, receipts, lab reports), and Supabase Edge Functions.
+                          </li>
+                          <li>
+                            Tested with Vitest and Playwright across Next.js 15, React 19, and
+                            TypeScript.
+                          </li>
+                        </ul>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap justify-center md:justify-start gap-2 mt-2">
+                <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                  Next.js 15
+                </div>
+
+                <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                  React 19
+                </div>
+
+                <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                  TypeScript
+                </div>
+
+                {showMoreClinicOS && (
+                  <>
+                    <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                      Tailwind CSS
+                    </div>
+
+                    <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                      Supabase PostgreSQL
+                    </div>
+
+                    <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                      Supabase Auth
+                    </div>
+
+                    <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                      Supabase Storage
+                    </div>
+
+                    <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                      PostgreSQL RLS
+                    </div>
+
+                    <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                      Edge Functions
+                    </div>
+
+                    <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                      PDF Generation
+                    </div>
+
+                    <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                      Vitest
+                    </div>
+
+                    <div className="bg-portfolio-background text-portfolio-text-dark w-fit px-3 py-2 rounded-md shadow-sm font-semibold text-xs md:text-md">
+                      Playwright
+                    </div>
+                  </>
+                )}
+
+                <div
+                  onClick={toggleShowMoreClinicOS}
+                  className="cursor-pointer flex justify-center items-center rounded-[26px] px-4 py-1 text-portfolio-text-dark font-bold text-xs md:text-md"
+                >
+                  {showMoreClinicOS ? 'Show Less' : 'Show More'}
+
+                  <svg
+                    aria-hidden="true"
+                    focusable="false"
+                    className="svg-inline--fa fa-chevron-down ml-2"
+                    role="img"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 448 512"
+                  >
+                    <path
+                      fill="currentColor"
+                      d={
+                        showMoreClinicOS
+                          ? 'M207.9 271.4L16.6 80.3c-9.3-9.4-24.5-9.4-33.8 0L.7 62.4c-9.4 9.4-9.4 24.6 0 34L207.9 327.6c9.4 9.4 24.6 9.4 34 0L447.3 96.4c9.4-9.4 9.4-24.6 0-34l-17.1-17.9c-9.3-9.4-24.5-9.4-33.8 0L207.9 271.4z'
+                          : 'M432.6 209.3L224 392.4 15.4 209.3c-9.5-9.2-24.7-8.9-33.9.7s-8.9 24.7.7 33.9L224 444.8l192.9-201c9.5-9.2 8.9-24.7-.7-33.9-9.6-9.6-24.8-9.9-34.4-.6z'
+                      }
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+
+              <div className="flex flex-col items-center md:flex-row gap-6 md:gap-4 mt-4">
+                <button
+                  onClick={handleClinicOSClick}
+                  type="button"
+                  className="chakra-button transition duration-300 shadow-md rounded-full self-center font-bold p-4 md:p-8 py-5 md:py-6 min-w-[180px] text-portfolio-highlighter bg-portfolio-background border-2 border-portfolio-highlighter"
+                >
+                  View Project Details
+                </button>
+
+                <button className="chakra-button transition duration-300 shadow-md rounded-full self-center font-bold p-4 md:p-8 py-5 md:py-6 min-w-[180px] text-portfolio-highlighter bg-portfolio-background border-2 border-portfolio-highlighter">
+                  <a
+                    href="https://hospital-management-c8hn.vercel.app/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    View Project
+                  </a>
+                </button>
+              </div>
+            </div>
+
+            <div className="md:h-[350px] relative md:w-5/12 rounded-[20px]">
+              <div className="image-container undefined">
+                <img
+                  alt="ClinicOS Multi-Clinic Healthcare Platform"
+                  src={p1}
+                  className="md:h-[350px] h-[200px] object-contain real-image relative duration-700 ease-in-out grayscale-0 blur-0 scale-100"
+                />
+              </div>
+            </div>
+          </div>
         </div>
         <div className="bg-portfolio-fold-bg shadow-md w-full h-fit rounded-[20px] p-4 md:p-8 flex gap-4 flex-col justify-between mb-10">
           <div className="flex gap-4 flex-col md:flex-row flex-col-reverse justify-between">

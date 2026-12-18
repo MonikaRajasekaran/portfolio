@@ -9,8 +9,7 @@ export default function Herosection() {
             <p className="text-portfolio-text-medium text-sm md:text-xl font-semibold mb-1 mt-2 md:mt-0">Hi, my name is</p>
             <h1 className="text-portfolio-highlighter text-3xl md:text-5xl font-manrope font-black mb-2 md:mb-4">Monika Rajasekaran</h1>
             <p className="text-portfolio-text-light text-xs md:text-base font-normal leading-relaxed">
-              Senior Full Stack &amp; Frontend Developer with 5+ years of experience engineering scalable, high-performance web applications using React, Next.js, Node.js, and the MERN stack.
-            </p>
+Frontend-focused developer with 5+ years of experience building responsive, scalable, and production-ready web applications using React.js, Next.js, TypeScript, and modern frontend technologies.            </p>
             <div className="text-portfolio-text-medium flex flex-col md:flex-row items-center gap-2 text-sm md:text-lg font-medium mt-4"></div>
             <div className="bg-portfolio-secondary text-white rounded-[20px] flex gap-y-2 md:gap-0 justify-around items-center mt-6 min-h-[100px] p-2 md:p-0 shadow-md">
               <div className="text-center flex-1 md:border-r-white md:border-r-[1px] last:border-r-0 flex flex-col justify-center items-center md:h-[100px]">
