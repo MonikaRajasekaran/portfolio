@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.8bd82747.css",
-    "main.js": "/portfolio/static/js/main.f7cad280.js",
+    "main.css": "/portfolio/static/css/main.4d2cf653.css",
+    "main.js": "/portfolio/static/js/main.c763362f.js",
     "static/media/trip-landingpage.png": "/portfolio/static/media/trip-landingpage.f9d3f8e05412087ab4d6.png",
     "static/media/waytomdy1.png": "/portfolio/static/media/waytomdy1.9a2aa594c33a82391b44.png",
     "static/media/udemy.png": "/portfolio/static/media/udemy.b14c2998d36dc1e7f34b.png",
@@ -35,11 +35,11 @@
     "static/media/skill11.png": "/portfolio/static/media/skill11.d9fcf54cca347876e9d6.png",
     "static/media/mongodb.svg": "/portfolio/static/media/mongodb.d18b3c0417bd19d758ccab324a5a44a5.svg",
     "index.html": "/portfolio/index.html",
-    "main.8bd82747.css.map": "/portfolio/static/css/main.8bd82747.css.map",
-    "main.f7cad280.js.map": "/portfolio/static/js/main.f7cad280.js.map"
+    "main.4d2cf653.css.map": "/portfolio/static/css/main.4d2cf653.css.map",
+    "main.c763362f.js.map": "/portfolio/static/js/main.c763362f.js.map"
   },
   "entrypoints": [
-    "static/css/main.8bd82747.css",
-    "static/js/main.f7cad280.js"
+    "static/css/main.4d2cf653.css",
+    "static/js/main.c763362f.js"
   ]
 }
