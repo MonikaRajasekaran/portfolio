@@ -1,8 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import p1 from '../assets/p1.png'
-import p2 from '../assets/p2.png'
-import invoiceBanner from '../assets/bulkmail.png'
 
 const Project = () => {
   const navigate = useNavigate();
@@ -523,7 +521,7 @@ const Project = () => {
               </div>
               <div class="md:h-[350px] relative md:w-5/12 rounded-[20px]">
                 <div class="image-container undefined">
-                  <img alt="image" src={p1} class="md:h-[350px] h-[200px] object-contain real-image relative
+                  <img alt="TripAdvisor clone preview" src={p1} class="md:h-[350px] h-[200px] object-contain real-image relative
             duration-700 ease-in-out grayscale-0 blur-0 scale-100" />
                 </div>
               </div>

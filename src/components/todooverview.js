@@ -248,7 +248,7 @@ function Mailoverview() {
                                                             <div data-rmiz-wrap="visible">
                                                                 <div className="image-container undefined">
                                                                     <Zoom>
-                                                                        <img alt="Deployment Image" src={Tabview} className="real-image relative duration-700 ease-in-out grayscale-0 blur-0 scale-100" />
+                                                                        <img alt="Deployment preview" src={Tabview} className="real-image relative duration-700 ease-in-out grayscale-0 blur-0 scale-100" />
                                                                     </Zoom>
                                                                 </div>
                                                             </div>

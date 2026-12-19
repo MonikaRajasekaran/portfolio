@@ -1,5 +1,4 @@
 import React from 'react';
-import dashboardImg from '../assets/bulkmail.png'
 import invoiceImg from '../assets/invoice.jpeg'
 import Zoom from 'react-medium-image-zoom';
 import 'react-medium-image-zoom/dist/styles.css';

@@ -28,7 +28,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage}
+                    <img alt="HTML icon" src={skillimage}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
@@ -39,7 +39,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage3}
+                    <img alt="CSS icon" src={skillimage3}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
@@ -49,7 +49,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage4}
+                    <img alt="Tailwind CSS icon" src={skillimage4}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
@@ -60,7 +60,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage1}
+                    <img alt="Bootstrap icon" src={skillimage1}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
@@ -71,7 +71,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage5}
+                    <img alt="JavaScript icon" src={skillimage5}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
@@ -81,7 +81,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage8}
+                    <img alt="React icon" src={skillimage8}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
@@ -91,7 +91,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage11}
+                    <img alt="PHP icon" src={skillimage11}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
@@ -101,7 +101,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage12}
+                    <img alt="MySQL icon" src={skillimage12}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
@@ -111,7 +111,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage7}
+                    <img alt="Node.js icon" src={skillimage7}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
@@ -121,7 +121,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage9}
+                    <img alt="MongoDB icon" src={skillimage9}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
@@ -131,7 +131,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage10}
+                    <img alt="Express icon" src={skillimage10}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
@@ -141,7 +141,7 @@ export default function About() {
           <div class="bg-skill shadow-md group  relative h-[50px] w-[50px] md:h-[80px] md:w-[80px] rounded-[10px] md:rounded-[20px] flex justify-center items-center">
                 <div class="h-[30px] w-[30px] md:h-[50px] md:w-[50px] hover:scale-125">
                    <div class="image-container undefined">
-                    <img alt="image" src={skillimage6}
+                    <img alt="Git icon" src={skillimage6}
                    class="real-image relative
                       duration-700 ease-in-out grayscale-0 blur-0 scale-100" /></div>
                 </div>
