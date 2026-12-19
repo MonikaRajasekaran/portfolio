@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import p1 from '../assets/p1.png'
+import ClinicOSDemoCredentials from './ClinicOSDemoCredentials';
 
 const Project = () => {
   const navigate = useNavigate();
@@ -187,6 +188,8 @@ const Project = () => {
                   </svg>
                 </div>
               </div>
+
+              <ClinicOSDemoCredentials />
 
               <div className="flex flex-col items-center md:flex-row gap-6 md:gap-4 mt-4">
                 <button

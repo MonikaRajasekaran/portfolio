@@ -6,6 +6,7 @@ import clinicImg from '../assets/clinic.png';
 import clinic1Img from '../assets/clinic1.png';
 import clinic2Img from '../assets/clinic2.png';
 import clinic3Img from '../assets/clinic3.png';
+import ClinicOSDemoCredentials from './ClinicOSDemoCredentials';
 
 const CLINIC_SCREENSHOTS = [
   { src: clinicImg, alt: 'ClinicOS sign-in screen', caption: 'ClinicOS Sign In & Patient Portal' },
@@ -101,6 +102,15 @@ function ClinicOSOverview() {
                     className="h-full flex cursor-pointer items-center hover:no-underline px-6 py-2 rounded-full font-rubik font-semibold text-portfolio-text-light"
                   >
                     Main Modules
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#demo-access"
+                    onClick={scrollToSection('demo-access')}
+                    className="h-full flex cursor-pointer items-center hover:no-underline px-6 py-2 rounded-full font-rubik font-semibold text-portfolio-text-light"
+                  >
+                    Demo Access
                   </a>
                 </li>
               </ul>
@@ -310,6 +320,31 @@ function ClinicOSOverview() {
                             single standalone appointment application.
                           </p>
                         </span>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <section className="styles_milestone__Qzjm7" id="demo-access">
+                  <div className="html-parser">
+                    <div>
+                      <div>
+                        <span className="leading-relaxed">
+                          <h1>Demo Access</h1>
+                          <p>
+                            Recruiters and reviewers can sign in directly on{' '}
+                            <a
+                              href="https://hospital-management-c8hn.vercel.app/"
+                              target="_blank"
+                              rel="noreferrer"
+                              className="text-portfolio-highlighter underline"
+                            >
+                              ClinicOS
+                            </a>{' '}
+                            using the demo Clinic Owner account below:
+                          </p>
+                        </span>
+                        <ClinicOSDemoCredentials />
                       </div>
                     </div>
                   </div>
